@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <style>
+            body {
+                transition: background-color 0.5s;
+            }
+            h3:hover {
+                color: red;
+            }
+            h1:hover {
+                color: blue;
+            }
+            button:hover {
+                background-color: yellow;
+            }
+            button {
+                margin: 10px;
+                padding: 10px;
+                font-size: 16px;
+                border-radius: 50px;
+            }
+            body:hover {
+                background-color: lightgray;
+            }
+            img {
+                display: block;
+                margin-top: 20px;
+            }
+            img:hover {
+                transform: scale(1.1);
+                transition: transform 0.3s;
+                colour: rgb(0, 255, 0);
+            }
+            h2:hover {
+                color: green;
+            }
+            .rectangle {
+                width: 200px;
+                height: 100px;
+                background-color: rgb(0, 81, 255);
+                margin-top: 20px;
+                transition: background-color 0.5s;
+            
+            }
+            .rectangle:hover {
+                background-color: rgb(0, 255, 34);
+            }
+           
+        </style>
+        <title>hovering</title>
+    </head>
+    <body>
+        <h1>hover on this text</h1>
+        <br>
+        <br>
+        <h3>hover me</h3>
+        <br>
+        <br>
+
+       <button onclick="changeText()">new text</button>
+       <button onclick="changeImage()">new image</button>
+       <button onclick="changeRectangletocircle()">new shape</button>
+       <br>
+       <br>
+       <div class="rectangle"></div>
+       <script>
+        function changeRectangletocircle() {
+            const rectangle = document.querySelector('.rectangle');
+            rectangle.style.borderRadius = '100%';
+            rectangle.style.backgroundColor = 'rgb(255, 0, 0)';
+        }
+        
+        function changeText() {
+            document.body.innerHTML = "<h1>text changed</h1>";
+            document.body.innerHTML += "<h2>hello world</h2>";
+        }
+        function changeImage() {
+            document.body.innerHTML = "<h1>image changed</h1>";
+            document.body.innerHTML += "<img src='download.png' alt='Trulli' width='500' height='333'>";
+        }
+       </script>
+        
+    </body>
+    </html>
